@@ -1,0 +1,12 @@
+{
+  "name": "patogh-bazi",
+  "version": "1.0.0",
+  "description": "Patogh Bazi Telegram Game",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
